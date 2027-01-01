@@ -618,7 +618,7 @@ export default function HomePage() {
           <HomeSectionBackground
             mobileSrc="/china-access/hero-tech-network.png"
             desktopSrc="/china-access/hero-tech-network.png"
-            className="object-cover max-lg:object-center lg:object-contain lg:object-right lg:origin-[85%_center] lg:scale-[0.85] lg:[mask-image:radial-gradient(ellipse_75%_65%_at_64%_50%,black_65%,transparent_100%)]"
+            className="object-cover max-lg:top-auto max-lg:bottom-[7%] max-lg:h-[min(119vw,93%)] max-lg:object-[44%_center] max-lg:[mask-image:linear-gradient(to_bottom,transparent,black_16%,black_84%,transparent)] lg:object-contain lg:object-right lg:origin-[85%_center] lg:scale-[0.85] lg:[mask-image:radial-gradient(ellipse_75%_65%_at_64%_50%,black_65%,transparent_100%)]"
           />
         </div>
         <div className="motion-rail pointer-events-none absolute inset-y-0 left-0 z-20 flex w-[92px] max-lg:hidden lg:flex-col items-center justify-between border-r border-white/30 bg-gradient-to-b from-slate-950/94 via-slate-900/84 to-slate-950/94 py-8 shadow-[inset_-1px_0_0_rgba(255,255,255,0.18)]">
