@@ -293,27 +293,6 @@ export default function HomePage() {
           }
         }
         
-        @media (max-width: 1023px) {
-          .story-section.china-access {
-            min-height: 0 !important;
-            padding-bottom: 37vw;
-          }
-        }
-
-        @media (max-width: 639px) {
-          .story-section.china-access {
-            padding-bottom: 44vw;
-          }
-
-          .china-access .motion-visual img {
-            left: auto;
-            right: -1%;
-            width: 106%;
-            max-width: none;
-            mask-image: linear-gradient(to bottom, transparent, black 14%);
-          }
-        }
-
         /* 手机端优化 */
         @media (max-width: 768px) {
           .snap-section {
@@ -634,12 +613,12 @@ export default function HomePage() {
       </section>
 
       {/* China Access — mirror of Global Expansion: Global → China */}
-      <section className="motion-section story-section china-access relative flex min-h-[100svh] snap-section items-start py-8 sm:py-10 md:min-h-screen md:py-0">
+      <section className="motion-section story-section relative flex min-h-[100svh] snap-section items-start py-8 sm:py-10 md:min-h-screen md:py-0">
         <div className="motion-visual absolute inset-0 bg-[#070b13]">
           <HomeSectionBackground
             mobileSrc="/china-access/hero-tech-network.png"
             desktopSrc="/china-access/hero-tech-network.png"
-            className="object-contain object-right max-lg:top-auto max-lg:h-auto max-lg:object-bottom lg:origin-[85%_center] lg:scale-[0.85] lg:[mask-image:radial-gradient(ellipse_75%_65%_at_64%_50%,black_65%,transparent_100%)]"
+            className="object-cover max-lg:object-center lg:object-contain lg:object-right lg:origin-[85%_center] lg:scale-[0.85] lg:[mask-image:radial-gradient(ellipse_75%_65%_at_64%_50%,black_65%,transparent_100%)]"
           />
         </div>
         <div className="motion-rail pointer-events-none absolute inset-y-0 left-0 z-20 flex w-[92px] max-lg:hidden lg:flex-col items-center justify-between border-r border-white/30 bg-gradient-to-b from-slate-950/94 via-slate-900/84 to-slate-950/94 py-8 shadow-[inset_-1px_0_0_rgba(255,255,255,0.18)]">
@@ -648,7 +627,7 @@ export default function HomePage() {
             Born
           </span>
         </div>
-        <div className="motion-copy relative z-10 mx-auto flex w-full min-w-0 max-w-7xl flex-col px-[max(1rem,env(safe-area-inset-left,0px))] pr-[max(1rem,env(safe-area-inset-right,0px))] lg:pb-[max(2rem,env(safe-area-inset-bottom,0px))] pt-4 sm:px-6 sm:pt-6 md:px-8 lg:pb-[max(5rem,env(safe-area-inset-bottom,0px))] md:pt-12 lg:pl-[calc(5.75rem+0.5rem)] lg:pr-10">
+        <div className="motion-copy relative z-10 mx-auto flex w-full min-w-0 max-w-7xl flex-col px-[max(1rem,env(safe-area-inset-left,0px))] pr-[max(1rem,env(safe-area-inset-right,0px))] pb-[max(2rem,env(safe-area-inset-bottom,0px))] pt-4 sm:px-6 sm:pt-6 md:px-8 md:pb-[max(5rem,env(safe-area-inset-bottom,0px))] md:pt-12 lg:pl-[calc(5.75rem+0.5rem)] lg:pr-10">
           <div className="flex w-full justify-start">
             <div className="flex w-full max-w-2xl flex-col items-start space-y-4 text-left max-lg:max-w-none max-lg:items-stretch max-lg:rounded-2xl max-lg:border max-lg:border-white/12 max-lg:bg-slate-950/88 max-lg:px-4 max-lg:py-6 max-lg:text-left max-lg:shadow-[0_12px_40px_rgba(0,0,0,0.45)] sm:max-lg:px-6 sm:max-lg:py-8 sm:max-w-3xl sm:space-y-6 md:space-y-8 lg:max-w-[min(36rem,42vw)] lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:text-left lg:shadow-none [&_p]:break-words [&_p]:text-white lg:[&_p]:[text-shadow:0_1px_2px_rgba(0,0,0,0.9),0_2px_24px_rgba(0,0,0,0.75)] max-lg:[&_p]:[text-shadow:0_1px_2px_rgba(0,0,0,0.45)]">
               <h2 className="heading-serif w-full break-words text-[clamp(1.875rem,8vw,2.75rem)] font-light leading-[1.08] tracking-tight text-white [text-shadow:0_2px_24px_rgba(0,0,0,0.85),0_1px_3px_rgba(0,0,0,0.95)] sm:text-5xl md:text-6xl lg:text-7xl">
