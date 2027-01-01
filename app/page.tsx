@@ -300,6 +300,20 @@ export default function HomePage() {
           }
         }
 
+        @media (max-width: 639px) {
+          .story-section.china-access {
+            padding-bottom: 44vw;
+          }
+
+          .china-access .motion-visual img {
+            left: auto;
+            right: -1%;
+            width: 106%;
+            max-width: none;
+            mask-image: linear-gradient(to bottom, transparent, black 14%);
+          }
+        }
+
         /* 手机端优化 */
         @media (max-width: 768px) {
           .snap-section {
