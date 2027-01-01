@@ -593,13 +593,12 @@ export default function HomePage() {
 
       {/* China Access — mirror of Global Expansion: Global → China */}
       <section className="motion-section story-section relative flex min-h-[100svh] snap-section items-start py-8 sm:py-10 md:min-h-screen md:py-0">
-        <div className="motion-visual absolute inset-0">
+        <div className="motion-visual absolute inset-0 bg-[#070b13]">
           <HomeSectionBackground
-            mobileSrc="/china-access/hero-factory.jpg"
-            desktopSrc="/china-access/hero-factory.jpg"
-            className="object-cover object-center lg:object-[58%_center]"
+            mobileSrc="/china-access/hero-tech-network.png"
+            desktopSrc="/china-access/hero-tech-network.png"
+            className="object-contain object-right max-lg:object-bottom lg:origin-[85%_center] lg:scale-[0.85] lg:[mask-image:radial-gradient(ellipse_75%_65%_at_64%_50%,black_65%,transparent_100%)]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/72 to-slate-950/18 max-lg:bg-slate-950/58" aria-hidden />
         </div>
         <div className="motion-rail pointer-events-none absolute inset-y-0 left-0 z-20 flex w-[92px] max-lg:hidden lg:flex-col items-center justify-between border-r border-white/30 bg-gradient-to-b from-slate-950/94 via-slate-900/84 to-slate-950/94 py-8 shadow-[inset_-1px_0_0_rgba(255,255,255,0.18)]">
           <Image src="/logo/born_logo_white.png" alt="" width={70} height={24} className="h-5 w-auto opacity-95" />
@@ -608,24 +607,24 @@ export default function HomePage() {
           </span>
         </div>
         <div className="motion-copy relative z-10 mx-auto flex w-full min-w-0 max-w-7xl flex-col px-[max(1rem,env(safe-area-inset-left,0px))] pr-[max(1rem,env(safe-area-inset-right,0px))] pb-[max(2rem,env(safe-area-inset-bottom,0px))] pt-4 sm:px-6 sm:pt-6 md:px-8 md:pb-[max(5rem,env(safe-area-inset-bottom,0px))] md:pt-12 lg:pl-[calc(5.75rem+0.5rem)] lg:pr-10">
-          <div className="flex w-full max-w-2xl flex-col rounded-2xl border border-white/10 bg-slate-950/88 p-5 shadow-[0_12px_40px_rgba(0,0,0,0.45)] sm:p-7 lg:max-w-[min(37rem,46vw)] lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none">
-            <h2 className="heading-serif max-w-full break-words text-[clamp(1.875rem,8.5vw,2.75rem)] font-light leading-[1.06] tracking-tight text-white [text-shadow:0_2px_24px_rgba(0,0,0,0.85),0_1px_3px_rgba(0,0,0,0.95)] sm:text-5xl md:text-6xl lg:text-7xl">
-              {content.chinaAccessTitle}
-            </h2>
-            <p className="mt-5 text-sm font-semibold uppercase tracking-[0.16em] text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.9)] sm:text-base">
-              {content.chinaAccessDirection}
-            </p>
-            <p className="mt-5 max-w-xl break-words text-[0.9375rem] leading-relaxed text-white/95 [text-shadow:0_1px_2px_rgba(0,0,0,0.9),0_2px_24px_rgba(0,0,0,0.75)] sm:text-base md:text-lg">
-              {content.chinaAccessDescription}
-            </p>
-            <Link
-              href="/china-access"
-              className="group mt-5 inline-flex min-h-[44px] items-center self-start bg-transparent py-2 text-base font-medium text-white transition-colors duration-500 hover:text-amber-200 md:text-lg"
-            >
-              <span className="border-b border-white/55 pb-0.5 [text-shadow:0_1px_2px_rgba(0,0,0,0.95),0_2px_18px_rgba(0,0,0,0.85)] transition-colors group-hover:border-amber-200/90">
-                {content.exploreChinaAccess}
-              </span>
-            </Link>
+          <div className="flex w-full justify-start">
+            <div className="flex w-full max-w-2xl flex-col items-start space-y-4 text-left max-lg:max-w-none max-lg:items-stretch max-lg:rounded-2xl max-lg:border max-lg:border-white/12 max-lg:bg-slate-950/88 max-lg:px-4 max-lg:py-6 max-lg:text-left max-lg:shadow-[0_12px_40px_rgba(0,0,0,0.45)] sm:max-lg:px-6 sm:max-lg:py-8 sm:max-w-3xl sm:space-y-6 md:space-y-8 lg:max-w-[min(36rem,42vw)] lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:text-left lg:shadow-none [&_p]:break-words [&_p]:text-white lg:[&_p]:[text-shadow:0_1px_2px_rgba(0,0,0,0.9),0_2px_24px_rgba(0,0,0,0.75)] max-lg:[&_p]:[text-shadow:0_1px_2px_rgba(0,0,0,0.45)]">
+              <h2 className="heading-serif w-full break-words text-[clamp(1.875rem,8vw,2.75rem)] font-light leading-[1.08] tracking-tight text-white [text-shadow:0_2px_24px_rgba(0,0,0,0.85),0_1px_3px_rgba(0,0,0,0.95)] sm:text-5xl md:text-6xl lg:text-7xl">
+                {content.chinaAccessTitle}
+              </h2>
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-cyan-100 sm:text-base">
+                {content.chinaAccessDirection}
+              </p>
+              <p className="text-[0.9375rem] leading-relaxed text-white/95 sm:text-base md:text-lg">{content.chinaAccessDescription}</p>
+              <Link
+                href="/china-access"
+                className="group inline-flex min-h-[44px] items-center bg-transparent py-2 text-base font-medium text-white transition-colors duration-500 hover:text-cyan-100 max-lg:self-start md:text-lg lg:self-start"
+              >
+                <span className="border-b border-white/55 pb-0.5 [text-shadow:0_1px_2px_rgba(0,0,0,0.95),0_2px_18px_rgba(0,0,0,0.85)] transition-colors group-hover:border-cyan-200/90">
+                  {content.exploreChinaAccess}
+                </span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>

@@ -39,7 +39,13 @@ export function GlobalOfficesFan({ offices }: { offices: Office[] }) {
       element.style.zIndex = String(40 - distance)
       element.style.pointerEvents = distance > 2 ? "none" : "auto"
     })
-    chipRefs.current[active]?.scrollIntoView({ inline: "center", block: "nearest" })
+    // Center the chip within its row without scrolling the page to the contact section.
+    const chip = chipRefs.current[active]
+    const row = chip?.parentElement
+    if (chip && row) {
+      const offset = chip.getBoundingClientRect().left - row.getBoundingClientRect().left
+      row.scrollLeft += offset + (chip.offsetWidth - row.clientWidth) / 2
+    }
   }, [active, spread])
 
   return (
